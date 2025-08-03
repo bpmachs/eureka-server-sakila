@@ -9,5 +9,6 @@ public class EurekaServerSakilaApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(EurekaServerSakilaApplication.class, args);
 	}
+		//checking git checrrypick
 
 }
